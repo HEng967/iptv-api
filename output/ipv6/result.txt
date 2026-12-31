@@ -1611,6 +1611,8 @@ CETV-4,http://gslbmgsplive.miguvideo.com/migu/kailu/cetv4/50/20240709/index.m3u8
 武汉教育,https://stream1.freetv.fun/wu-yi-jiao-yu-11.ctv
 武汉教育,https://stream1.freetv.fun/wu-yi-jiao-yu-4.m3u8
 武汉教育,https://stream1.freetv.fun/wu-yi-jiao-yu-6.m3u8
+武汉新闻综合,https://stream1.freetv.fun/wu-yi-xin-wen-zong-he-1.m3u8
+武汉新闻综合,https://stream1.freetv.fun/wu-yi-xin-wen-zong-he-7.m3u8
 江夏新闻综合,https://stream1.freetv.fun/jiang-xia-xin-wen-zong-he-5.m3u8
 十堰新闻,https://stream1.freetv.fun/shi-yan-xin-wen-1.m3u8
 十堰新闻,https://stream1.freetv.fun/shi-yan-xin-wen-3.m3u8
@@ -3288,7 +3290,6 @@ NBTV-4,url
 武汉五台文体,url
 武汉六台外语,url
 武汉经济,url
-武汉新闻综合,url
 武汉文体,url
 武汉外语,url
 郧阳新闻综合,url
